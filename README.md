@@ -20,3 +20,11 @@ pnpm db:down
 ```
 
 Test files are named `*.spec.js` so the agent-sandboxes repo's own `node --test` run doesn't pick them up.
+
+## Running CI manually
+
+CI can be started by hand: open the Actions tab, pick **CI**, and click **Run workflow**. Or from the command line:
+
+```sh
+gh workflow run CI
+```
